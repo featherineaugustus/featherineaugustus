@@ -13,8 +13,6 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=featherineaugustus&label=Profile%20views&color=0e75b6&style=flat" alt="featherineaugustus" /> </p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=featherineaugustus&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
 
 - 🔭 I’m currently working on **different machine learning projects to expand my industrial knowledge.**
 
@@ -29,7 +27,8 @@
 <a href="https://linkedin.com/in/https://sg.linkedin.com/in/pehweiyan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://sg.linkedin.com/in/pehweiyan" height="30" width="40" /></a>
 </p>
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=featherineaugustus&show_icons=true&theme=radical)
+[![WY's GitHub stats](https://github-readme-stats.vercel.app/api?username=featherineaugustus&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
+[![trophy](https://github-profile-trophy.vercel.app/?username=featherineaugustus&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=featherineaugustus&" alt="featherineaugustus" /></p>
