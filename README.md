@@ -31,4 +31,4 @@
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=featherineaugustus&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=featherineaugustus&" alt="featherineaugustus" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=featherineaugustus&theme=dark" alt="featherineaugustus" /></p>
