@@ -30,6 +30,6 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=featherineaugustus&show_icons=true&locale=en&layout=compact" alt="featherineaugustus" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-profile-trophy.vercel.app/?featherineaugustus=ryo-ma&theme=onedark" alt="featherineaugustus" /></p>
+[![trophy](https://github-profile-trophy.vercel.app/?featherineaugustus=ryo-ma)](https://github.com/featherineaugustus/github-profile-trophy)
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=featherineaugustus&" alt="featherineaugustus" /></p>
