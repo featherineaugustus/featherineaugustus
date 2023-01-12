@@ -28,7 +28,7 @@
 </p>
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=featherineaugustus&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=featherineaugustus&langs_count=5)](https://github.com/anuraghazra/github-readme-stats)
 
 [![WY's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=featherineaugustus&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
