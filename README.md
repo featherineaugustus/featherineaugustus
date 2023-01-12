@@ -27,7 +27,7 @@
 <a href="https://linkedin.com/in/https://sg.linkedin.com/in/pehweiyan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://sg.linkedin.com/in/pehweiyan" height="30" width="40" /></a>
 </p>
 
-[![WY's GitHub stats](https://github-readme-stats.vercel.app/api?username=featherineaugustus&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![WY's GitHub stats](https://github-readme-stats.vercel.app/api?username=featherineaugustus)](https://github.com/anuraghazra/github-readme-stats)
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=featherineaugustus&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
