@@ -8,7 +8,26 @@
 <h3 align="center">My thesis is on the application of different deep learning frameworks to detect abnormalities in electroencephalogram (EEG). EEG signals are extremely noisy by nature, with extremely low signal-to-noise ratio (SNR). Hence, detecting, identifying, and locating abnormalities not limited to spikes, slow waves, artifacts, and seizures can be extremely challenging. The gold standard for EEG annotation remains in the hands of neurologist and trained technicians. My thesis hence explore the possibility to automate the EEG reviewing process via various machine and deep learning approachs.</h3>
 //-->
 
-<h3 align="center">This github contains random mini-projects, leetcode questions, and other stuff I had found online. For these projects, I had edited and beautified the source code, to make them more comprehensible to the wider audience. By no means I claim any work belongs to me unless clearly stated otherwise.</h3>
+<h3 align="center">I build games and interactive software that bring together storytelling, systems programming, and research. My recent work ranges from Unreal Engine prototypes and bilingual visual novels to a research archive with an AI librarian. This profile collects personal projects, experiments, and learning notes; each repository describes its own scope and sources.</h3>
+
+<h2 align="center">What I Have Been Working On</h2>
+
+### Game Development
+
+- **[Sovereign Break](https://github.com/featherineaugustus/Sovereign-Break)** — an original Unreal Engine 5 and C++ action-fighting game, with a growing character roster, versus mode, campaign, and cutscenes.
+- **[CAT-SIMULATOR](https://github.com/featherineaugustus/CAT-SIMULATOR)** — a third-person Unreal sandbox about being a mischievous house cat.
+- **[Hinamizawa: Open World Chaos](https://github.com/featherineaugustus/Hinamizawa-1983)** — an Unreal prototype exploring an open village, looping days, investigation, side quests, and adjustable psychological horror.
+
+### Narrative Games and Localization
+
+- **[Kokonotsu no Hi](https://github.com/featherineaugustus/Kokonotsu-no-Hi)** — a bilingual English/Japanese horror mystery visual novel, with branching investigations and multiple endings.
+- **[When the Cats Cry](https://github.com/featherineaugustus/Neko-No-Naku-Koro-Ni)** — a personal Ren'Py visual novel project in English and Japanese, with a multi chapter story and eight endings.
+- I also build small asset pipelines for original visual and audio materials, and tools to support Japanese text and localization.
+
+### Web, Research, and AI
+
+- **[The Sea of Fragments](https://github.com/featherineaugustus/The-Sea-of-Fragments)** — a Next.js archive for Japanese studies, research, and creative work, featuring an AI librarian, interactive mini games, and cited news summaries.
+- My research background includes EEG analysis and machine learning. Publications and research details are on [Google Scholar](https://scholar.google.com/citations?user=jJK0jc8AAAAJ&hl=en).
 
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=featherineaugustus&label=Profile%20views&color=0e75b6&style=flat" alt="featherineaugustus" /> </p>
